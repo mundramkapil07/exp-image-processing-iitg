@@ -1,5 +1,8 @@
-### Rafael C. Gonzalez and Richard E. Woods, Digital Image Processing, 4th Edition, Pearson, 2018.
 
-### OpenCV Documentation: https://docs.opencv.org
+## References
 
-### MATLAB & Python Image Processing Tutorials – NPTEL Virtual Labs
+[1] R. C. Gonzalez and R. E. Woods, *Digital Image Processing*, 4th ed. Pearson, 2018.
+
+[2] OpenCV, "OpenCV documentation." [Online]. Available: https://docs.opencv.org/
+
+[3] NPTEL and Virtual Labs, "MATLAB and Python image processing tutorials." [Online]. Available: https://www.vlab.co.in/
